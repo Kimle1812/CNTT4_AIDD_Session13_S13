@@ -1,0 +1,11 @@
+Build sau khi khôi phục dependency
+==================================
+Lệnh: npm run build
+
+Kết quả:
+vite v7.1.5 building for production...
+34 modules transformed.
+dist/index.html                   0.40 kB
+dist/assets/index-CgUUFkXM.css    5.25 kB
+dist/assets/index-BELffVYL.js   198.13 kB
+✓ built in 8.40s

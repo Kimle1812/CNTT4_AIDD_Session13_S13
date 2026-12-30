@@ -1,0 +1,12 @@
+Audit dependency (trước mọi nâng cấp)
+=====================================
+Lệnh: npm audit
+
+Kết quả:
+1 critical severity vulnerability
+direct dependency: vite@7.1.5 (devDependency)
+advisory: GHSA-p4f5-76q4-ffq7
+
+Đối chiếu production dependency:
+Lệnh: npm audit --omit=dev
+0 vulnerabilities

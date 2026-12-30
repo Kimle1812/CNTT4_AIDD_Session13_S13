@@ -1,0 +1,13 @@
+Regression test trước khi sửa
+==============================
+Lệnh: node --test tests/date.test.js
+
+Kết quả:
+not ok 4 - addDaysISO preserves years below 100
+Expected: '0001-01-02'
+Actual:   '1901-01-02'
+# tests 8
+# pass 7
+# fail 1
+
+Nguyên nhân: Date.UTC coi năm từ 0 đến 99 là năm 1900 đến 1999.

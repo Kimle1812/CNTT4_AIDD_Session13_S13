@@ -1,0 +1,20 @@
+Kiểm tra luồng đặt phòng qua API
+================================
+GET /api/rooms?date=2030-12-30
+POST /api/bookings với Phòng Sen, Nam, 30/12/2030, 11:00–12:00
+GET /api/bookings?owner=Nam
+
+Kết quả:
+AvailableRoom  : Phòng Sen
+BookingCreated : True
+ListedDate     : 2030-12-30
+ListedTime     : 11:00-12:00
+
+Kiểm tra đầu vào ngày sai ở API phòng:
+GET /api/rooms?date=not-a-date
+HTTP 200; trả 3 phòng; cả 3 có bookedSlots rỗng.
+
+Kiểm tra lịch ngày đã qua:
+POST /api/bookings với date=2026-12-29 -> HTTP 201
+PATCH /api/bookings/{id}/cancel -> HTTP 409
+Không thể hủy lịch đã bắt đầu hoặc đã qua

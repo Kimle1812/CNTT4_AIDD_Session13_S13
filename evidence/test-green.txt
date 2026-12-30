@@ -1,0 +1,11 @@
+Kiểm thử sau sửa và refactor
+============================
+Lệnh: npm test
+
+Kết quả:
+# tests 28
+# pass 28
+# fail 0
+
+Baseline trước khi thêm regression test: 27 test, pass 27, fail 0.
+Refactor không sửa file test; số test trước/sau refactor: 28 -> 28.
